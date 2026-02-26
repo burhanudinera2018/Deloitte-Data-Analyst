@@ -83,6 +83,7 @@ streamlit run src/app.py --server.port 8502
 ```
 http://localhost:8502
 ```
+<img width="1280" height="760" alt="deloitte_1" src="https://github.com/user-attachments/assets/2dad3bde-1b77-4715-97ab-0928a587d3bf" />
 
 ## 📊 Cara Menggunakan Dashboard
 
