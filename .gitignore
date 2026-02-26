@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+*.pyc
+*.pyd
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual Environment
+venv_deloitte/
+env_deloitte/
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+*.jupyter/
+profile_default/
+ipython_config.py
+
+# Streamlit
+.streamlit/
+
+# Data files (opsional, jika ingin exclude)
+# data/*.json
+# !data/daikibo-telemetry-data.json
+
+# Logs and outputs
+logs/
+*.log
+outputs/screenshots/
+outputs/reports/
+*.tmp
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
